@@ -2,7 +2,7 @@
   _-Note, these will still use programming, but they will be less focused on that aspect_
 
 ## Wind Tunnel Project:
- > The overall idea behind this project is to make a PWM controller for 2x 12v fans. This will show how I can use an arduino 
+ > The overall idea behind this project is to make a PWM controller for 2x 12v fans. This will show how to use an arduino 
 >  as a controller rather than as just a power source for circuits.
 
 ### [ Main Tasks ]
@@ -16,4 +16,16 @@
     base.
 * Consider what other applications can be added to this?
 
-## Next Project ->
+## Sensor Controlled Robot:
+ > Using a sensor, create a robot that can maneuver around using just the sensor and some optimal code. The best way to do this would be to figure out how to optimize movement based on what collisions the sensor has ex: Algorithm to choosing what direction it should move.
+
+### [ Main Tasks ]
+* Figure out how the sensor generates and receives data, how can we use this to determine what angle the robot should turn?
+* Most likely using an Arduino Motor Shield, we will want to hook up one/two dc motors to the arduino that will vary their speed depending on a level of accuracy that must be attained. The front wheels will be controlled using a servo for rotation.
+* Figuring out a way to send data from the arduino to a web server for handling more intensive scripts will be necessary for future projects and it seems relevant to try this option out with a web camera.
+
+## Laser Cat Distractor
+> Recreate Michael Reeve's "A Robot That Shoots A Laser in Your Eye" to use image recognition to move the laser on the ground in random patterns while also avoiding designated targets.
+
+### [ Main Tasks ]
+* We will want to avoid hitting the cats in the eye with this and as a series of randomly generated movements will most likely not be able to do this on its own, we will want to create an algorithm which makes use of image recognition to avoid my cats face.
